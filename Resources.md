@@ -1,4 +1,3 @@
-# Resources
 RESTful API Info
 https://cloud.google.com/blog/products/application-development/rest-vs-rpc-what-problems-are-you-trying-to-solve-with-your-apis
 
